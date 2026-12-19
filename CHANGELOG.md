@@ -4,7 +4,29 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-19)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`9e2243e`](https://github.com/stdlib-js/stdlib/commit/9e2243eff3e0907c53fe7fe18be56e1f31022b79) - handle boolean ndarrays in `ndarray/base/includes` [(#17619)](https://github.com/stdlib-js/stdlib/pull/17619)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17616](https://github.com/stdlib-js/stdlib/issues/17616)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +34,7 @@
 
 <details>
 
+-   [`9e2243e`](https://github.com/stdlib-js/stdlib/commit/9e2243eff3e0907c53fe7fe18be56e1f31022b79) - **fix:** handle boolean ndarrays in `ndarray/base/includes` [(#17619)](https://github.com/stdlib-js/stdlib/pull/17619) _(by Madhav Sai)_
 -   [`aa0b7f5`](https://github.com/stdlib-js/stdlib/commit/aa0b7f5b374662fabca9f5a4819907b0008563cf) - **docs:** add missing comments [(#17251)](https://github.com/stdlib-js/stdlib/pull/17251) _(by Philipp Burckhardt)_
 -   [`ad3f046`](https://github.com/stdlib-js/stdlib/commit/ad3f04667c2cc32b6e749d8b08259afecff3f1e8) - **bench:** refactor to use string interpolation in `@stdlib/ndarray-base` [(#11434)](https://github.com/stdlib-js/stdlib/pull/11434) _(by Karan Anand)_
 
@@ -25,9 +48,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Madhav Sai
 -   Philipp Burckhardt
 
 </section>
